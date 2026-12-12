@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Product / community contact
+    url: https://juthoor.app
+    about: Questions about جذور / Juthoor
+  - name: Organization email
+    url: mailto:info@juthoor.app
+    about: Access and non-public topics
+  - name: Security report
+    url: https://github.com/JUTHOOR-APP/.github/blob/main/SECURITY.md
+    about: Vulnerability and data-exposure reporting under organization security policy

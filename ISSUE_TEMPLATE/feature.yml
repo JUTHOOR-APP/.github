@@ -1,0 +1,55 @@
+name: Feature request
+description: Product or engineering change for Juthoor
+title: "[feat] "
+labels: ["feature"]
+body:
+  - type: markdown
+    attributes:
+      value: State the user problem before the approach. Call out privacy impact when living people or identity data are involved.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Who is affected and what fails today
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+      description: Approach under consideration
+    validations:
+      required: false
+  - type: dropdown
+    id: privacy
+    attributes:
+      label: Privacy / living-person impact
+      options:
+        - None expected
+        - Changes who can see family data
+        - Touches verification or attachments
+        - Unsure
+    validations:
+      required: true
+  - type: dropdown
+    id: chapter
+    attributes:
+      label: Design / sprint chapter
+      options:
+        - Unsure
+        - Foundations
+        - Tree builder
+        - Matching
+        - Privacy / access
+        - Verification
+        - Admin / ops
+        - Other
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Definition of done
+    validations:
+      required: false

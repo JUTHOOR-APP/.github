@@ -1,0 +1,57 @@
+name: Bug report
+description: Defect against Juthoor software
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not attach identity documents or unredacted real private trees. See SECURITY.md for exposure reports.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Defect description
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: privacy
+    attributes:
+      label: Private family or living-person data involved?
+      options:
+        - No
+        - Yes - redacted description only
+        - Unsure
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: local / staging / production, browser
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Extra notes
+      description: Redacted logs or screenshots
+    validations:
+      required: false

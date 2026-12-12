@@ -1,0 +1,49 @@
+name: Security tracking issue
+description: Internal tracking for a security or privacy defect already reported through SECURITY.md
+title: "[security] "
+labels: ["security"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this only for internal tracking after a controlled report. Do not paste exploit details that expose living people. External reporters use the SECURITY.md email path.
+  - type: input
+    id: ref
+    attributes:
+      label: External report reference
+      description: Email date or internal incident id
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Working severity
+      options:
+        - Critical
+        - High
+        - Medium
+        - Low
+        - Untriaged
+    validations:
+      required: true
+  - type: dropdown
+    id: dataclass
+    attributes:
+      label: Highest data class touched
+      options:
+        - A - Identity proof
+        - B - Living person sensitive
+        - C - Genealogy structure
+        - D - Matching and review
+        - E - Account and ops
+        - F - Public reference
+        - Unknown
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Redacted summary
+      description: Enough for maintainers, no raw identity documents
+    validations:
+      required: true
